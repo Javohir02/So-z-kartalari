@@ -18,4 +18,4 @@ HTML, CSS, JavaScript
 `index.html` faylini brauzerda oching.
 
 ## Muallif
-Ismingizni shu yerga yozing
+Javohir Kuranboyev
