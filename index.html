@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>So'z kartalari</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>So'z kartalari</h1>
+      <p>Inglizcha so'zlarni kartalar bilan yodlang</p>
+    </header>
+
+    <section class="o-quv" aria-label="O'rganish">
+      <div class="holat">
+        <span id="oqim">0 / 0</span>
+        <span id="bilimlar">Bilaman: 0</span>
+      </div>
+
+      <div class="karta-joy">
+        <button id="karta" class="karta" aria-label="Kartani aylantirish">
+          <span class="yon old" id="old"></span>
+          <span class="yon orqa" id="orqa"></span>
+        </button>
+      </div>
+      <p class="maslahat">Aylantirish uchun kartani bosing (yoki Space). Almashtirish: ← →</p>
+
+      <div class="tugmalar">
+        <button id="oldingi">← Oldingi</button>
+        <button id="bilmayman" class="bilmayman">Bilmayman</button>
+        <button id="bilaman" class="bilaman">Bilaman</button>
+        <button id="keyingi">Keyingi →</button>
+      </div>
+
+      <div class="qoshimcha">
+        <button id="aralashtir" class="havola">Aralashtirish</button>
+        <button id="yonalish" class="havola">Yo'nalish: ingliz → o'zbek</button>
+        <button id="qaytadan" class="havola">Natijani nolga tushirish</button>
+      </div>
+    </section>
+
+    <section class="boshqaruv" aria-label="Kartalarni boshqarish">
+      <h2>Yangi karta qo'shish</h2>
+      <form id="forma" autocomplete="off">
+        <input type="text" id="inglizcha" placeholder="Inglizcha (masalan: apple)" maxlength="40" required>
+        <input type="text" id="ozbekcha" placeholder="O'zbekcha (masalan: olma)" maxlength="40" required>
+        <button type="submit">Qo'shish</button>
+      </form>
+
+      <h2>Barcha kartalar <span id="soni"></span></h2>
+      <ul id="royxat"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
